@@ -1,0 +1,31 @@
+{
+  "fps": [
+    24,
+    1
+  ],
+  "runtime_frames": 48,
+  "beats": [
+    "approach",
+    "lift"
+  ],
+  "shots": [
+    {
+      "id": "wide",
+      "frames": 25,
+      "covers": [
+        "approach"
+      ],
+      "direction": "right"
+    },
+    {
+      "id": "close",
+      "frames": 26,
+      "overlap": 3,
+      "covers": [
+        "lift"
+      ],
+      "event": 7,
+      "direction": "right"
+    }
+  ]
+}

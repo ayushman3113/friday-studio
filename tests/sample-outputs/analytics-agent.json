@@ -1,0 +1,107 @@
+{
+  "trend_pp_per_period": null,
+  "cohorts": {
+    "A": {
+      "ctr": {
+        "rate": 0.1,
+        "interval95": [
+          0.08290944359309571,
+          0.1201519631953484
+        ]
+      },
+      "watch_hours": 0.9166666666666666,
+      "mean_seconds": 30.0,
+      "conversion": {
+        "rate": 0.08,
+        "interval95": [
+          0.04109346148438061,
+          0.14998107700948735
+        ]
+      },
+      "survival": [
+        {
+          "rate": 1.0,
+          "interval95": [
+            0.9662560647018358,
+            0.9999999999999999
+          ]
+        },
+        {
+          "rate": 0.7727272727272727,
+          "interval95": [
+            0.6859950477981386,
+            0.841053714766499
+          ]
+        },
+        {
+          "rate": 0.6363636363636364,
+          "interval95": [
+            0.5432766706052174,
+            0.7202477106771015
+          ]
+        }
+      ],
+      "expected_clicks_if_unchanged": 200.0
+    },
+    "B": {
+      "ctr": {
+        "rate": 0.15,
+        "interval95": [
+          0.12921007251308828,
+          0.1734686584268003
+        ]
+      },
+      "watch_hours": 1.7777777777777777,
+      "mean_seconds": 40.0,
+      "conversion": {
+        "rate": 0.06666666666666667,
+        "interval95": [
+          0.03661185666960744,
+          0.11836235511605896
+        ]
+      },
+      "survival": [
+        {
+          "rate": 1.0,
+          "interval95": [
+            0.9765538048284947,
+            1
+          ]
+        },
+        {
+          "rate": 0.75625,
+          "interval95": [
+            0.6842262061492823,
+            0.8162576188253212
+          ]
+        },
+        {
+          "rate": 0.6875,
+          "interval95": [
+            0.6119941011632153,
+            0.7542135756474702
+          ]
+        }
+      ],
+      "expected_clicks_if_unchanged": 300.0
+    }
+  },
+  "ctr_contrasts": [
+    {
+      "group": "B",
+      "baseline": "A",
+      "delta_pp": 4.999999999999999,
+      "relative_lift": 0.4999999999999999,
+      "interval95_pp": [
+        2.104619704533229,
+        7.903213816878463
+      ]
+    }
+  ],
+  "possible_outliers": [],
+  "ctr_chart_per_2pp": [
+    "A 10.00% #####",
+    "B 15.00% ########"
+  ],
+  "note": "Independent Bernoulli intervals, unadjusted comparisons. Ordered rows need comparable exposure. Outliers require five rows and nonzero MAD."
+}

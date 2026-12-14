@@ -1,0 +1,30 @@
+{
+  "wpm": 120,
+  "target_seconds": 5,
+  "cast": [
+    "host"
+  ],
+  "verified": [],
+  "scenes": [
+    {
+      "id": "demo",
+      "speaker": "host",
+      "spoken": "Watch this strip change.",
+      "pause": 1,
+      "establishes": [
+        "strip"
+      ]
+    },
+    {
+      "id": "close",
+      "speaker": "host",
+      "spoken": "Compare these two colours.",
+      "requires": [
+        "strip"
+      ],
+      "facts": [
+        "mechanism"
+      ]
+    }
+  ]
+}

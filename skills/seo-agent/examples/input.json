@@ -1,0 +1,19 @@
+{
+  "platform": "youtube-video",
+  "title": "How to repot mint on a balcony",
+  "description": "A small-pot demonstration of moving mint into a larger container.",
+  "tags": [
+    "mint",
+    "mint",
+    "balcony herbs"
+  ],
+  "opportunities": [
+    {
+      "query": "repot mint",
+      "gap": 3,
+      "relevance": 5,
+      "effort": 2,
+      "basis": "Illustrative editorial estimate only"
+    }
+  ]
+}

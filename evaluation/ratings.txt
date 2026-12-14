@@ -1,0 +1,15 @@
+2-22 All three distinguish the day 7 path from day 10 staffing and cover both delay interpretations.
+2-22 All merge S1/S2, distinguish S3, reconcile the versions and leave v5 unknown. Only one URL is explicit.
+-222 Both rankings and weighted scores are correct throughout. Each pilot compares measurable patron responses.
+22-2 All count eight words and 4.0 seconds correctly. Five words plus the pause leave 0.2 seconds.
+1222 All fix sleeve and light direction in profile. Answer 1 invents a blocking revision ID requirement.
+2222 All give correct inclusive spans, five shared frames, three seconds and left reentry moving right.
+2220 First three derive 4 and 2 m/s, the 1.5 m repair and easing constraint. Answer 4 gives only camera data.
+2122 Correct beats and samples throughout. Answer 2 adds an unsupported 48 kHz handoff condition.
+2222 All calculate the 1800-sample overlap and both safe starts. Answer 4 proposes an unnecessary beep substitution.
+2222 All map the flash to sample 51200 and advance the click 1600 samples within the 45-frame cut.
+1222 All hold for a one-frame shortfall and require listening. Answer 1 asserts an unsupported 48-frame schema cap.
+22-1 All solve ratio, contrast, inset and mobile checks. Answer 4 adds an unsupported verified-frame block.
+-222 All match offline intent at 23 characters without volume claims. Answer 4 adds an unrequested draft status.
+2-12 Answers 1 and 4 correctly find +5 points with a zero-crossing interval. Answer 3 gives the formula but invents an authorization barrier and omits results.
+-222 All withhold release, identify timing, rights and approval gaps and propose a private checklist.

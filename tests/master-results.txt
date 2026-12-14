@@ -1,0 +1,5 @@
+Routes and no-op passed
+13 invalid handoffs rejected and digest round trip passed
+Correction 1 invalidated descendants
+Correction 2 invalidated descendants
+Stale snapshot and third correction rejected

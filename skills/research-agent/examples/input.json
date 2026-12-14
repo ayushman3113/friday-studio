@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "guide",
+      "locator": "https://example.org/spec#sync",
+      "published": "2025-01-23"
+    },
+    {
+      "id": "mirror",
+      "locator": "https://example.org/spec?utm_source=note"
+    },
+    {
+      "id": "field",
+      "locator": "lab-log-3"
+    }
+  ],
+  "claims": [
+    {
+      "id": "offline",
+      "claim": "Offline sync queues changes",
+      "evidence": [
+        {
+          "source": "guide",
+          "stance": "supports",
+          "pin": "§2 queue"
+        },
+        {
+          "source": "field",
+          "stance": "opposes",
+          "pin": "row 7, v1.2"
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "claim": "All tiers export",
+      "evidence": []
+    }
+  ]
+}

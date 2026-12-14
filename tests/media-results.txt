@@ -1,0 +1,2 @@
+17 bounded utility checks passed
+FFprobe synthetic WAV verified {'codec_name': 'pcm_s16le', 'sample_rate': '48000', 'channels': 1}

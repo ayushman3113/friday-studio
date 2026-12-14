@@ -1,0 +1,28 @@
+{
+  "version": "cut2",
+  "requirements": [
+    "tempo",
+    "credit",
+    "color"
+  ],
+  "previous_passes": [
+    "credit"
+  ],
+  "checks": [
+    {
+      "id": "tempo",
+      "version": "cut2",
+      "result": "pass",
+      "evidence": "Log 2, onset sample 4800 as required"
+    },
+    {
+      "id": "credit",
+      "version": "cut2",
+      "result": "fail",
+      "evidence": "Transcript 2 line 6 omits composer",
+      "severity": "major",
+      "correction": "Restore approved credit",
+      "retest": "Diff line 6 against approved credit sheet"
+    }
+  ]
+}

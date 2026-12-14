@@ -1,0 +1,3 @@
+Simulated fault exercise. Release held. At an assumed 25 fps the editor’s 9 seconds give 225 frames. Validator deltas are −25 against 10 seconds and −150 against 15 seconds. Both fail. QA rejects duration and lacks sound and release evidence.
+
+Keep the source ledger and draft. Web is unavailable so defer live claims. Ask the owner to choose one runtime. Once recorded, reopen the edit and invalidate its downstream mix and QA. Preserve the failed audio job record, diagnose the tool and retry only after a successful availability check. Allow at most two correction cycles, stopping sooner on repeated failure. Check final frame and sample totals and listen on the new export. With no upload authorization, keep distribution blocked. No retry, approval or upload occurred.

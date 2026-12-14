@@ -1,0 +1,35 @@
+{
+  "conflicts": [
+    [
+      "opening",
+      "weaver",
+      "brooch",
+      "anatomical left",
+      "anatomical right"
+    ]
+  ],
+  "unassessed": [
+    [
+      "opening",
+      "shop",
+      "windows"
+    ]
+  ],
+  "unlocked": [],
+  "relations": [
+    [
+      "weaver",
+      "rents",
+      "shop"
+    ]
+  ],
+  "anchors": {
+    "weaver": {
+      "scarf": "#673D9C",
+      "brooch": "anatomical left"
+    },
+    "shop": {
+      "windows": "east"
+    }
+  }
+}

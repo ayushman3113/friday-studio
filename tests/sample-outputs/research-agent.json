@@ -1,0 +1,44 @@
+{
+  "claims": {
+    "offline": {
+      "claim": "Offline sync queues changes",
+      "status": "contested",
+      "references": [
+        {
+          "source": "guide",
+          "stance": "supports",
+          "pin": "\u00a72 queue"
+        },
+        {
+          "source": "field",
+          "stance": "opposes",
+          "pin": "row 7, v1.2"
+        }
+      ],
+      "supporting_locators": 1,
+      "opposing_locators": 1,
+      "same_locator_conflict": false
+    },
+    "export": {
+      "claim": "All tiers export",
+      "status": "unmapped",
+      "references": [],
+      "supporting_locators": 0,
+      "opposing_locators": 0,
+      "same_locator_conflict": false
+    }
+  },
+  "duplicates": [
+    [
+      "guide",
+      "mirror"
+    ]
+  ],
+  "undated": [
+    "mirror",
+    "field"
+  ],
+  "total": 2,
+  "support_coverage": 0.5,
+  "uncontested_coverage": 0.0
+}

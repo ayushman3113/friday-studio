@@ -1,0 +1,18 @@
+Start UTC 2026-12-14T04:17:06.6227062Z
+1 max(2+4+1,2+3+1)=7. Serial 2+4+3+1=10. Extra workday 11. Assumed 24-frame 24fps preview for mandatory fields.
+2 S1=S2 normalized, S3 distinct.
+3 .7*9+.3*3=7.2 vs .7*6+.3*8=6.6. .4*9+.6*3=5.4 vs .4*6+.6*8=7.2.
+4 60/150=.4. 8*.4+.8=4. 5*.4+.8=2.8.
+5 Missing required environment ID. Null denotes blocked, cannot validate.
+6 30+50-5=75. 30-5+1=26.
+7 10/20=.5 s per segment. 2/.5=4 and 1/.5=2 m/s. Cap 3 forces frame 11 at 1.5 m with constant linear motion. Easing would require exceeding cap elsewhere. No computation field or rig, objects prohibited.
+8 6*60/75=4.8, 4*60/100=2.4. 44100*(4.8,7.2)=(211680,317520).
+9 48000/25=1920. 21000-19200=1800. 11*1920=21120. 27120/1920 rounds up to 15.
+10 30+15=45. (30+8-6)*1600=51200. 51200-52800=-1600.
+11 49/25=1.96. 96000/48000=2. Required 50 exceeds schema max 48. Missing IDs/hash/dimensions denoted null, cannot validate.
+12 1200/675=16/9. 1.05/.05=21. 60-38=22.
+13 PowerShell string length 23.
+14 Arithmetic reference only, excluded from performance handoff under authenticity gate. 16/200=.08, 26/200=.13, difference 5 pp. SE=sqrt((.08*.92+.13*.87)/200)=.03055323. 5 +/- 196*SE=[-.9884,10.9884] pp includes zero, inconclusive.
+15 No calculation.
+15 numbered JSON lines parsed. No external actions.
+Finish UTC 2026-12-14T04:17:55.1850541Z

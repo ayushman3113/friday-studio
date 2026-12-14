@@ -1,0 +1,11 @@
+test_board (__main__.Checks.test_board) ... ok
+test_reject_malformed (__main__.Checks.test_reject_malformed) ... ok
+test_research (__main__.Checks.test_research) ... ok
+test_script (__main__.Checks.test_script) ... ok
+test_strategy (__main__.Checks.test_strategy) ... ok
+test_world (__main__.Checks.test_world) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.055s
+
+OK

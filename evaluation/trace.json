@@ -1,0 +1,178 @@
+[
+  {
+    "added": "market",
+    "result": {
+      "order": [
+        "market"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "5e7e6a6ed3abdef80a1ef77faec4cba514c8169f2e0ea9d6cd9f321fea4981ec"
+    }
+  },
+  {
+    "added": "schedule",
+    "result": {
+      "order": [
+        "market",
+        "schedule"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "3f684461b7eabc0107e8c55da88739374239773a89d4f98eacb8784b3da0ff18"
+    }
+  },
+  {
+    "added": "estimate",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "ae4cc668156cbfcd671030757282c7a934e9597e8d271279a9d154bb30fc6d30"
+    }
+  },
+  {
+    "added": "voice",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "voice"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "97078d2871bdce41dd564293bb485c9e1d554f2b68b02af883582e3aacb987dd"
+    }
+  },
+  {
+    "added": "picture",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "voice",
+        "picture"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "69de8298f509286eecb7453305c6678bde8858de0bb1ff24a2c86090f636b981"
+    }
+  },
+  {
+    "added": "audio",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "voice",
+        "picture",
+        "audio"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "ddc55ad84c8b5ae576647b57ead8c328dd10352f4864abfd392170a070018910"
+    }
+  },
+  {
+    "added": "cover",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "voice",
+        "picture",
+        "audio",
+        "cover"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "c05c3e9a1096dbd0cbd6ec1c92e692a31178842ab33212addd472c3d47fb01d1"
+    }
+  },
+  {
+    "added": "faults",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "faults",
+        "voice",
+        "picture",
+        "audio",
+        "cover"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "8469328612f096c7d3fdd4d2350894feb4b3cafd5a9500db7742d9d5a11090ca"
+    }
+  },
+  {
+    "added": "draft",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "faults",
+        "voice",
+        "picture",
+        "audio",
+        "cover",
+        "draft"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "a663b1395805991046cc2ce21981249a011a843b294d6f01fd471d1990f6fa85"
+    }
+  },
+  {
+    "added": "revised",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "faults",
+        "voice",
+        "picture",
+        "audio",
+        "cover",
+        "draft",
+        "revised"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "0ad14861e0fdc19869c8d0f531b09264af69458e0463d8eb1288577278f5efc3"
+    }
+  },
+  {
+    "added": "qa",
+    "result": {
+      "order": [
+        "market",
+        "schedule",
+        "estimate",
+        "faults",
+        "voice",
+        "picture",
+        "audio",
+        "cover",
+        "draft",
+        "revised",
+        "qa"
+      ],
+      "eligible": [],
+      "open_tasks": [],
+      "digest": "c1d00824da023c01d137dbf2f26ebb2bcab2a70cffd3afabd392124592bbd38b"
+    }
+  }
+]

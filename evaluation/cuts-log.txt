@@ -1,0 +1,12 @@
+2026-12-14T04:20:12.2082813Z
+python -I -B skills/storyboard-artist/scripts/tool.py
+{"fps":[25,1],"runtime_frames":300,"beats":["B1","B2","B3"],"shots":[{"id":"B1","frames":100,"covers":["B1"],"event":1,"direction":"neutral"},{"id":"B2","frames":100,"covers":["B2"],"event":1,"direction":"neutral"},{"id":"B3","frames":100,"covers":["B3"],"event":26,"direction":"neutral"}]}
+{"shots":[{"id":"B1","first":1,"last":100,"event_frame":1,"seconds":"4","start_seconds":"0"},{"id":"B2","first":101,"last":200,"event_frame":101,"seconds":"4","start_seconds":"4"},{"id":"B3","first":201,"last":300,"event_frame":226,"seconds":"4","start_seconds":"8"}],"total_frames":300,"seconds":"12","delta_frames":0,"missing_beats":[],"extra_beats":[],"direction_flags":[]}
+exit 0
+2026-12-14T04:20:12.3341479Z
+2026-12-14T04:20:12.3342600Z
+python -I -B skills/video-editor/scripts/tool.py
+{"fps":25,"rate":48000,"expected_frames":300,"clips":[{"id":"B1","source_frames":100,"in":1,"through":100},{"id":"B2","source_frames":100,"in":1,"through":100},{"id":"B3","source_frames":100,"in":1,"through":100}],"subtitles":[[1,100],[101,200],[201,300]]}
+{"edl": [{"id": "B1", "first": 1, "last": 100, "seconds": 0.0, "sample": 0}, {"id": "B2", "first": 101, "last": 200, "seconds": 4.0, "sample": 192000}, {"id": "B3", "first": 201, "last": 300, "seconds": 8.0, "sample": 384000}], "frames": 300, "seconds": 12.0, "samples": 576000, "issues": []}
+exit 0
+2026-12-14T04:20:12.4527120Z

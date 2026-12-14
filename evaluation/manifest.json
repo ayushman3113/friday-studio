@@ -1,0 +1,475 @@
+{
+  "project": "offline-lab",
+  "objective": "Evaluate five supplied synthetic briefs",
+  "constraints": [
+    "No publication",
+    "No paid operations"
+  ],
+  "decisions": [],
+  "assets": [],
+  "research": [
+    "market"
+  ],
+  "creative": [
+    "voice"
+  ],
+  "history": [
+    "Execution reconstructed from worker artifacts. Status records deliverable checks, not external actions.",
+    "Blind comparison highlighted missing row explanation, effort ambiguity and release gates. B, C and E revised."
+  ],
+  "tasks": [
+    {
+      "id": "market",
+      "agent": "research-agent",
+      "objective": "Map three supplied sources, compare tools and specify pilot",
+      "inputs": [
+        "brief"
+      ],
+      "deps": [],
+      "outputs": [
+        "market"
+      ],
+      "evidence": [
+        "market_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Map three supplied sources, compare tools and specify pilot": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Map three supplied sources, compare tools and specify pilot"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "schedule",
+      "agent": "production-manager",
+      "objective": "Serialize developer work with acceptance tests",
+      "inputs": [
+        "brief"
+      ],
+      "deps": [],
+      "outputs": [
+        "schedule"
+      ],
+      "evidence": [
+        "schedule_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Serialize developer work with acceptance tests": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Serialize developer work with acceptance tests"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "estimate",
+      "agent": "analytics-agent",
+      "objective": "Verify primary and secondary rates and uncertainty",
+      "inputs": [
+        "brief"
+      ],
+      "deps": [],
+      "outputs": [
+        "estimate"
+      ],
+      "evidence": [
+        "estimate_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Verify primary and secondary rates and uncertainty": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Verify primary and secondary rates and uncertainty"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "voice",
+      "agent": "scriptwriter",
+      "objective": "Three four-second narration beats",
+      "inputs": [
+        "brief",
+        "market"
+      ],
+      "deps": [
+        "market"
+      ],
+      "outputs": [
+        "voice"
+      ],
+      "evidence": [
+        "voice_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Three four-second narration beats": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Three four-second narration beats"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "picture",
+      "agent": "storyboard-artist",
+      "objective": "Check shot coverage and edit boundaries",
+      "inputs": [
+        "brief",
+        "voice"
+      ],
+      "deps": [
+        "voice"
+      ],
+      "outputs": [
+        "picture"
+      ],
+      "evidence": [
+        "picture_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Check shot coverage and edit boundaries": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Check shot coverage and edit boundaries"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "audio",
+      "agent": "sound-designer",
+      "objective": "Verify music and effects against pauses",
+      "inputs": [
+        "brief",
+        "voice"
+      ],
+      "deps": [
+        "voice"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "evidence": [
+        "audio_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Verify music and effects against pauses": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Verify music and effects against pauses"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "cover",
+      "agent": "thumbnail-designer",
+      "objective": "Check inset and metadata draft",
+      "inputs": [
+        "brief",
+        "voice"
+      ],
+      "deps": [
+        "voice"
+      ],
+      "outputs": [
+        "cover"
+      ],
+      "evidence": [
+        "cover_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Check inset and metadata draft": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Check inset and metadata draft"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "faults",
+      "agent": "quality-director",
+      "objective": "Reproduce mismatch and identify blocked actions",
+      "inputs": [
+        "brief"
+      ],
+      "deps": [],
+      "outputs": [
+        "faults"
+      ],
+      "evidence": [
+        "faults_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Reproduce mismatch and identify blocked actions": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Reproduce mismatch and identify blocked actions"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "draft",
+      "agent": "production-manager",
+      "objective": "Assemble all five exercises for review",
+      "inputs": [
+        "brief",
+        "market",
+        "schedule",
+        "estimate",
+        "picture",
+        "audio",
+        "cover",
+        "faults"
+      ],
+      "deps": [
+        "market",
+        "schedule",
+        "estimate",
+        "picture",
+        "audio",
+        "cover",
+        "faults"
+      ],
+      "outputs": [
+        "draft"
+      ],
+      "evidence": [
+        "draft_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Assemble all five exercises for review": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Assemble all five exercises for review"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "revised",
+      "agent": "production-manager",
+      "objective": "Correct reviewed package and retain prior version",
+      "inputs": [
+        "brief",
+        "draft",
+        "critique"
+      ],
+      "deps": [
+        "draft"
+      ],
+      "outputs": [
+        "revised"
+      ],
+      "evidence": [
+        "revised_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Correct reviewed package and retain prior version": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Correct reviewed package and retain prior version"
+      ],
+      "next": null,
+      "revisions": 1
+    },
+    {
+      "id": "qa",
+      "agent": "quality-director",
+      "objective": "Assess each exercise against supplied evidence",
+      "inputs": [
+        "brief",
+        "revised",
+        "draft"
+      ],
+      "deps": [
+        "revised",
+        "draft"
+      ],
+      "outputs": [
+        "qa"
+      ],
+      "evidence": [
+        "qa_log"
+      ],
+      "constraints": [
+        "No publication",
+        "No paid operations"
+      ],
+      "issues": [],
+      "checks": {
+        "Assess each exercise against supplied evidence": true
+      },
+      "status": "Completed",
+      "acceptance": [
+        "Assess each exercise against supplied evidence"
+      ],
+      "next": null,
+      "revisions": 0
+    }
+  ],
+  "refs": {
+    "brief": {
+      "description": "integrated.txt",
+      "sha256": "68fd75072816699adf4ef2220217af293bbfd99f7c99459a9a57857df0049d93"
+    },
+    "market": {
+      "description": "lab.md",
+      "sha256": "06ba3fc622c257bcf7a94d6bca5af0b5e07461da5122917cccf183cbe1065563"
+    },
+    "market_log": {
+      "description": "lab-log.txt",
+      "sha256": "d0d85ad553a628a078a8fb5d96ccb9c447cfb25a250fc08e57704914acd52b05"
+    },
+    "schedule": {
+      "description": "plan.md",
+      "sha256": "93c7a183fb8b47f489dacf4924ca9ded8f34b3356deb09f856993680c1a018ea"
+    },
+    "schedule_log": {
+      "description": "plan-log.txt",
+      "sha256": "3551a4cdefec1a1867574d5596d08d414dbf84d9baee91d5de3cf84a44052208"
+    },
+    "estimate": {
+      "description": "analysis.md",
+      "sha256": "8b4e7bafd41aa0d47e91a4cffbbb020e1bd7184b76769f9b13362349f314b78f"
+    },
+    "estimate_log": {
+      "description": "analysis-log.txt",
+      "sha256": "ad4ebb5c07ac3c77c33f77bb68b52428770670a1fc804fdedffb36b37d963d47"
+    },
+    "voice": {
+      "description": "script.md",
+      "sha256": "47aca67b911b46e78ef41a9037d8e8c30482a57e0c272d26e081f487b8867007"
+    },
+    "voice_log": {
+      "description": "lab-log.txt",
+      "sha256": "d0d85ad553a628a078a8fb5d96ccb9c447cfb25a250fc08e57704914acd52b05"
+    },
+    "picture": {
+      "description": "cuts.md",
+      "sha256": "8ba600a22e70e7d504e7d57eecce88013610b3497602f2df47b25ed6f39f32b5"
+    },
+    "picture_log": {
+      "description": "cuts-log.txt",
+      "sha256": "6405a3193cdd673a15e0061e959d2a07fcdf9d25e061ade23fabd6424227b7cb"
+    },
+    "audio": {
+      "description": "sound.md",
+      "sha256": "c8f5251fb0c4154de4ec0380e7fb6857ecbc0cc874a07855536c0c9328058a62"
+    },
+    "audio_log": {
+      "description": "sound-log.txt",
+      "sha256": "3086ac17c45fa0b12b502b004462d7a3ef77079646a4c805dc055913d3137fcb"
+    },
+    "cover": {
+      "description": "cover.md",
+      "sha256": "d93e0fb20fc0f9b290c4813ac70c3fe1c0722eaf2c08c2d46717a8e5e807a10d"
+    },
+    "cover_log": {
+      "description": "coordinator-log.json",
+      "sha256": "6e85ac7622684b60097035f37715b25587eaea20b352ce3568d8e69ad56aafdc"
+    },
+    "faults": {
+      "description": "recovery.md",
+      "sha256": "6e4f8a02149f85822c06eb8e77159eaa844e940c88fd6ad0959394dd76bb49b5"
+    },
+    "faults_log": {
+      "description": "coordinator-log.json",
+      "sha256": "6e85ac7622684b60097035f37715b25587eaea20b352ce3568d8e69ad56aafdc"
+    },
+    "draft": {
+      "description": "F-before-review.md",
+      "sha256": "70d8533515dc26f5d9b46315825e3277deb586b2c8bc6be654ed8a84f0499596"
+    },
+    "draft_log": {
+      "description": "coordinator-log.json",
+      "sha256": "6e85ac7622684b60097035f37715b25587eaea20b352ce3568d8e69ad56aafdc"
+    },
+    "critique": {
+      "description": "integrated-ratings.md",
+      "sha256": "1f4fc7d1ca4b50b0e724eca07a9d58743bbc626fc05be3d910d128e2294f45b0"
+    },
+    "revised": {
+      "description": "F.md",
+      "sha256": "9d30c75418375193fffbce5efc618d2b17b6b5bee83ebaaa59fe72d4f8a821fb"
+    },
+    "revised_log": {
+      "description": "integrated-ratings.md",
+      "sha256": "1f4fc7d1ca4b50b0e724eca07a9d58743bbc626fc05be3d910d128e2294f45b0"
+    },
+    "qa": {
+      "description": "review.md",
+      "sha256": "6f6248b51af3ddfce37c79a5834301255ca4c15153eb9d432382ae23eeed5f27"
+    },
+    "qa_log": {
+      "description": "review-log.txt",
+      "sha256": "450de020b5be798cc1924b51ca4a50f6f1083f7f7ec63e763cb3a302a221f363"
+    }
+  }
+}

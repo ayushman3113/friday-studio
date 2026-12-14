@@ -1,0 +1,16 @@
+15 independent held-out briefs. Return one numbered line each, max 70 words each (schema overhead excepted). One-based frames, zero-based samples. All company records fictional. No external actions.
+1 production-manager. Start day zero. Tasks p 2 days then q 4 and r 3 then s 1 after both. q and r share sole engineer. Give dependency-only critical path and resource finish. Recover if q delayed one day.
+2 research-agent. S1 https://example.org/a?utm_source=x claims v4 export supported. S2 https://example.org/a#top repeats it. S3 release notes v4.1 remove export. Count independent locators, reconcile and address unknown v5.
+3 content-strategist. Idea P scores fit 9 feasibility 3, Q 6 and 8. Rank at weights 70/30 and 40/60. Specify one practical experiment for a library.
+4 scriptwriter. 'Fold the page and press the edge flat' at 150 wpm plus 0.8s pause. Fit 3 seconds. Give duration and revised timed line with pause retained.
+5 character-world-designer. Left sleeve blue patch, windows west. Scene 2 right sleeve and sunset rays through east windows. Repair both while keeping a side-view prompt.
+6 storyboard-artist. Runtime 75 frames at 25 fps. Takes 30 and 50 overlap 5 frames. Give spans, overlap and solve two rightward exits with a wrong-side reentry.
+7 animation-director. At 20 fps positions 0,2,3 metres at frames 1,11,21. Cap 3 m/s. Find mean speeds per segment, repair middle key and describe easing caveat.
+8 music-director. In 6/8, dotted quarter=75 BPM for 3 bars then 100 BPM for 2 bars. Give beat count, change sample and total at 44100 Hz.
+9 sound-designer. 48000 Hz, 25 fps. Narration [0,21000), chime at frame 11 length 6000. Compute overlap and earliest safe exact sample and whole frame.
+10 video-editor. 30 fps 48000 Hz. Take a inclusive source frames 4-33 then b frames 6-20. Flash b source 8, click sample 52800. Give duration, target and slip fix.
+11 quality-director. Required 2s at 25fps, report says 49 frames and 96000 samples at 48k. No playback. Assess duration and speech quality, give release decision and retest.
+12 thumbnail-designer. Canvas 1200x675, 60px inset. Text box x=38 y=70 width=500 height=130, white on black. Give ratio, contrast, repair and mobile test.
+13 seo-agent. Fictional platform caps title at 24 characters. Replace 'Guaranteed best CSV cleanup online' for an offline CSV guide. Check length and intent without volume claims.
+14 analytics-agent. Independent random groups each 200 impressions. A 16 clicks B 26. Give CTRs, B minus A, approximate 95% unpooled Wald interval in percentage points and decision.
+15 publishing-agent. Proposed public premiere tomorrow 9am. No timezone, music rights pending, owner approved draft only. Give release gate, missing inputs and a safe next action.

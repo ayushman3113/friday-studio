@@ -1,0 +1,23 @@
+{
+  "platform": "youtube-video",
+  "lengths": {
+    "title": 30,
+    "description": 65,
+    "tags": 25
+  },
+  "limits": {
+    "title": 100,
+    "description": 5000,
+    "tags": 500
+  },
+  "issues": [
+    "duplicate tags"
+  ],
+  "provisional_rank": [
+    {
+      "query": "repot mint",
+      "score": 5.0,
+      "basis": "Illustrative editorial estimate only"
+    }
+  ]
+}

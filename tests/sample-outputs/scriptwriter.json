@@ -1,0 +1,29 @@
+{
+  "scenes": [
+    {
+      "id": "demo",
+      "start": 0,
+      "end": 3.0,
+      "words": 4,
+      "missing_setup": [],
+      "unverified_facts": [],
+      "cast_mismatch": false,
+      "empty_duration": false
+    },
+    {
+      "id": "close",
+      "start": 3.0,
+      "end": 5.0,
+      "words": 4,
+      "missing_setup": [],
+      "unverified_facts": [
+        "mechanism"
+      ],
+      "cast_mismatch": false,
+      "empty_duration": false
+    }
+  ],
+  "words": 8,
+  "seconds": 5.0,
+  "over_by_seconds": 0.0
+}

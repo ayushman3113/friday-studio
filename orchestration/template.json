@@ -1,0 +1,59 @@
+{
+  "project": "demo",
+  "objective": "Assess experiment",
+  "decisions": [],
+  "constraints": [
+    "No uploads"
+  ],
+  "research": [],
+  "creative": [],
+  "assets": [],
+  "history": [],
+  "refs": {},
+  "tasks": [
+    {
+      "id": "assess",
+      "agent": "analytics-agent",
+      "objective": "Measure the difference in click rates",
+      "deps": [],
+      "inputs": [],
+      "constraints": [
+        "No uploads"
+      ],
+      "outputs": [],
+      "evidence": [],
+      "checks": {},
+      "status": "Awaiting input",
+      "issues": [
+        "Need authorized counts"
+      ],
+      "next": "verify",
+      "acceptance": [
+        "Include denominators and uncertainty"
+      ],
+      "revisions": 0
+    },
+    {
+      "id": "verify",
+      "agent": "quality-director",
+      "objective": "Recompute interval",
+      "deps": [
+        "assess"
+      ],
+      "inputs": [],
+      "constraints": [
+        "No uploads"
+      ],
+      "outputs": [],
+      "evidence": [],
+      "checks": {},
+      "status": "Pending",
+      "issues": [],
+      "next": null,
+      "acceptance": [
+        "Independent arithmetic agrees"
+      ],
+      "revisions": 0
+    }
+  ]
+}

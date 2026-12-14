@@ -1,0 +1,36 @@
+{
+  "entities": [
+    {
+      "id": "weaver",
+      "locks": {
+        "scarf": "#673D9C",
+        "brooch": "anatomical left"
+      }
+    },
+    {
+      "id": "shop",
+      "locks": {
+        "windows": "east"
+      }
+    }
+  ],
+  "relations": [
+    [
+      "weaver",
+      "rents",
+      "shop"
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "opening",
+      "observed": {
+        "weaver": {
+          "scarf": "#673D9C",
+          "brooch": "anatomical right"
+        },
+        "shop": {}
+      }
+    }
+  ]
+}

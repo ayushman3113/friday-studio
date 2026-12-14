@@ -1,0 +1,26 @@
+{
+  "shots": [
+    {
+      "id": "wide",
+      "first": 1,
+      "last": 25,
+      "event_frame": null,
+      "seconds": "25/24",
+      "start_seconds": "0"
+    },
+    {
+      "id": "close",
+      "first": 23,
+      "last": 48,
+      "event_frame": 29,
+      "seconds": "13/12",
+      "start_seconds": "11/12"
+    }
+  ],
+  "total_frames": 48,
+  "seconds": "2",
+  "delta_frames": 0,
+  "missing_beats": [],
+  "extra_beats": [],
+  "direction_flags": []
+}

@@ -1,0 +1,23 @@
+{
+  "weights": {
+    "fit": 3,
+    "feasibility": 2
+  },
+  "delta": 0.5,
+  "ideas": [
+    {
+      "id": "repair-demo",
+      "ratings": {
+        "fit": 9,
+        "feasibility": 4
+      }
+    },
+    {
+      "id": "repair-faq",
+      "ratings": {
+        "fit": 6,
+        "feasibility": 8
+      }
+    }
+  ]
+}

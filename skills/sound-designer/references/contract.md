@@ -1,0 +1,5 @@
+# Input and verification
+
+Run `python -I -B scripts/tool.py` from this skill folder with one UTF-8 JSON object on stdin (256 KiB maximum). Start from examples/input.json. Use only illustrated or documented fields. Extra keys may be ignored. The script returns JSON on stdout. A nonzero exit indicates invalid input. Inspect numeric outputs and any issues even on success.
+
+rate is Hz. samples is program length in sample frames. Up to 64 cues with unique id, length in samples and exactly one start (zero-based samples) or frame (one-based with fps and optional fps_den). Absolute sample boundaries round nearest, ties even. Half-open overlaps report shared sample count. Example overlap is 960 samples. Optional wav_base64 accepts a matching-rate short 16-bit PCM WAV as an independent excerpt. Combined-channel RMS uses 32768 reference with null for silence. Rail count includes both endpoints. No channel-specific analysis or clipping verdict. [WAV support](https://docs.python.org/3/library/wave.html)

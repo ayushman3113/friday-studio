@@ -1,0 +1,12 @@
+{
+  "order": [
+    "assess",
+    "verify"
+  ],
+  "eligible": [],
+  "open_tasks": [
+    "assess",
+    "verify"
+  ],
+  "digest": "538aac7e9ca50ca80c26af6c8000eab99ff6a73322984b48dfa84ff6304a2483"
+}

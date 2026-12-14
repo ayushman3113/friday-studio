@@ -1,0 +1,8 @@
+2026-12-14T04:19:08.4066638Z
+skills/production-manager> python scripts/tool.py
+stdin
+{"tasks":[{"id":"spec","resource":"lead","duration":2,"effort":2,"requirements":["R1"],"acceptance":"Approve format and limits"},{"id":"parser","resource":"developer","deps":["spec"],"duration":4,"effort":4,"requirements":["R2"],"acceptance":"Quoted fields match fixtures"},{"id":"UI","resource":"developer","deps":["spec"],"duration":3,"effort":3,"requirements":["R3"],"acceptance":"Text-only table shows truncation"},{"id":"QA","resource":"tester","deps":["parser","UI"],"duration":2,"effort":2,"requirements":["R1","R2","R3"],"acceptance":"Offline checks pass without network requests"}]}
+stdout
+{"reported_counts": {"pending": 4, "running": 0, "failed": 0, "done": 0}, "critical_path": ["spec", "parser", "QA"], "unconstrained": 8, "schedule": {"spec": {"start": 0, "end": 2, "slack": 0, "state": "pending", "resource": "lead"}, "parser": {"start": 2, "end": 6, "slack": 0, "state": "pending", "resource": "developer"}, "UI": {"start": 6, "end": 9, "slack": 1, "state": "pending", "resource": "developer"}, "QA": {"start": 9, "end": 11, "slack": 0, "state": "pending", "resource": "tester"}}, "planned_duration": 11, "estimated_effort": 11, "estimated_cost": null, "repair_then_recheck": [], "trace": {"R1": ["spec", "QA"], "R2": ["parser", "QA"], "R3": ["UI", "QA"]}, "risks": [], "missing_acceptance": []}
+exit 0
+2026-12-14T04:19:08.5268496Z

@@ -1,0 +1,21 @@
+{
+  "cues": [
+    {
+      "id": "voice",
+      "start": 0,
+      "end": 24000
+    },
+    {
+      "id": "bell",
+      "start": 23040,
+      "end": 28040
+    }
+  ],
+  "overlaps": [
+    [
+      "voice",
+      "bell",
+      960
+    ]
+  ]
+}

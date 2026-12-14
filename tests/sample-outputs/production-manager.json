@@ -1,0 +1,66 @@
+{
+  "reported_counts": {
+    "pending": 3,
+    "running": 0,
+    "failed": 1,
+    "done": 0
+  },
+  "critical_path": [
+    "outline",
+    "record",
+    "mix"
+  ],
+  "unconstrained": 7,
+  "schedule": {
+    "outline": {
+      "start": 0,
+      "end": 2,
+      "slack": 0,
+      "state": "pending",
+      "resource": "editor"
+    },
+    "record": {
+      "start": 2,
+      "end": 6,
+      "slack": 0,
+      "state": "failed",
+      "resource": "editor"
+    },
+    "titles": {
+      "start": 6,
+      "end": 9,
+      "slack": 1,
+      "state": "pending",
+      "resource": "editor"
+    },
+    "mix": {
+      "start": 9,
+      "end": 10,
+      "slack": 0,
+      "state": "pending",
+      "resource": null
+    }
+  },
+  "planned_duration": 10,
+  "estimated_effort": 8,
+  "estimated_cost": 160,
+  "repair_then_recheck": [
+    "record",
+    "mix"
+  ],
+  "trace": {
+    "r1": [
+      "outline"
+    ]
+  },
+  "risks": [
+    {
+      "task": "record",
+      "probability": 0.25,
+      "loss": 80,
+      "mitigation": "Reserve a second recording slot",
+      "exposure": 20.0
+    }
+  ],
+  "missing_acceptance": []
+}

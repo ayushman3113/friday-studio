@@ -1,0 +1,10 @@
+production-manager rejects duplicate keys, oversized input and unrecognized fields
+analytics-agent rejects duplicate keys, oversized input and unrecognized fields
+quality-director rejects duplicate keys, oversized input and unrecognized fields
+seo-agent rejects duplicate keys, oversized input and unrecognized fields
+publishing-agent rejects duplicate keys, oversized input and unrecognized fields
+planning validated critical path, slack, resource leveling, cost, effort, recovery, risk, cycle rejection
+analytics validated watch time, conversion, forecast, difference, lift, intervals, trend, outlier and denominators
+quality validated coverage, regressions, conflicts, stale checks and missing evidence
+SEO validated duplicates, priority, tag budget, prohibited characters, length and unknown profile
+publishing validated missing receipts, exact approval, changed visibility, offset requirement and no execution

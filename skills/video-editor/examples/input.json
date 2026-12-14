@@ -1,0 +1,42 @@
+{
+  "fps": 24,
+  "rate": 48000,
+  "expected_frames": 36,
+  "clips": [
+    {
+      "id": "wide",
+      "source_frames": 30,
+      "in": 3,
+      "through": 22
+    },
+    {
+      "id": "detail",
+      "source_frames": 24,
+      "in": 1,
+      "through": 20,
+      "overlap": 4
+    }
+  ],
+  "subtitles": [
+    [
+      1,
+      12
+    ],
+    [
+      13,
+      36
+    ]
+  ],
+  "sync": {
+    "frame": 17,
+    "actual": 33100
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "target": [
+    1080,
+    1920
+  ]
+}

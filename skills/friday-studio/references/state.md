@@ -1,0 +1,9 @@
+# Checkpoint protocol
+
+Run python -I -B scripts/tool.py with a single UTF-8 JSON object on stdin, at most 256 KiB. See [schema](manifest.schema.json) and the example. No file or network access. The host maintains the record and files. Store only sanitized opaque IDs and descriptions. Never include sensitive content, credentials or private paths. Each task inherits the enclosing project ID. Research, creative and assets list registered references. Decisions record explicit approvals only.
+
+Validate a manifest directly. A zero exit confirms structural invariants only. Inspect eligible and open_tasks. Pending means planned, Ready requires checked inputs and completed dependencies, Running requires actual start. Awaiting input, Failed, Blocked, Requires revision and Skipped need reasons. Completed requires artifact and evidence references, all checks true and no issues. Skip never unblocks dependents automatically. Replan around any approved omission. Do not call an all-skipped graph a delivery.
+
+Persist a new numbered JSON snapshot after every handoff, alongside immutable referenced files. Compute SHA-256 over actual bytes. On restore recompute each file hash using trusted local tools, compare the manifest digest to a separately retained trusted value and recheck live permissions. The validator cannot attest to file contents. Recover interrupted running tasks by inspecting output and receipts first. Mark uncertain tasks awaiting input.
+
+To invalidate a stale result send {"manifest":OBJECT,"digest":"PREVIOUS_DIGEST","revise":"task-id","reason":"observed defect"}. Preserve the old snapshot. The returned copy retains old references as history, clears affected checks and blocks descendants. Replace obsolete outputs and consumer references together with fresh IDs before resubmission. Revalidate each checkpoint. Resolve blockers individually. Two revisions per owner task maximum.

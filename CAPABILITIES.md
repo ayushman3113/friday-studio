@@ -1,0 +1,27 @@
+# Changes and verdicts
+
+**FUNCTIONAL BUT NO PROVEN IMPROVEMENT** applies to each of the fifteen rows. Each delivered a usable held-out answer and ran an example utility. None earned a higher task-utility rating than the strong ordinary control. Specific tool guarantees are narrower than the skill names. Live actions and deployment remain unverified. The [master](skills/friday-studio/SKILL.md) is **EXPERIMENTAL** as a general coordinator. Its state checks work, but extra coordination was not consistently worthwhile.
+
+Each linked folder contains SKILL.md, examples/input.json, a reference guide and scripts/tool.py. The model writes the deliverable. The utility computes or checks the properties below. For the exact answers and ratings in row order see [v2](evaluation/D.txt), [control](evaluation/A.txt), [original](evaluation/B.txt) and [scores](evaluation/decoded.md).
+
+| Skill | Prior boundary → tested addition | External dependency or limit |
+|---|---|---|
+| [Production Manager](skills/production-manager/SKILL.md) | Preview brief → critical path, slack, risk exposure, effort, cost, leveling, blocked successors. Seven days became ten with shared staffing. | Integer periods, one unary resource per task, heuristic schedule. Needs real owner updates. |
+| [Research](skills/research-agent/SKILL.md) | One finding → canonical URLs, mapped claims, coverage, opposing stances, date gaps. Two tracking variants collapsed. | Needs current pages for live verification. Locator equivalence cannot prove source independence. |
+| [Content Strategy](skills/content-strategist/SKILL.md) | Premise and tone → weighted ranking, sensitivity and pilot. Choice flipped when weights changed. | Audience fit remains hypothetical until measured. |
+| [Scriptwriter](skills/scriptwriter/SKILL.md) | Two beats → spoken timing, fact and setup dependencies, revision. Four seconds became 2.8 plus hold. | Needs timed reading for actual delivery. |
+| [Character and World](skills/character-world-designer/SKILL.md) | Registry pins → reusable identity locks, relationship and literal state checks. Repaired patch and window sides. | Image generation or actual reference inspection needs a compatible host. No rigs. |
+| [Storyboard](skills/storyboard-artist/SKILL.md) | Response frame → rational clock, transition coverage, direction flags. 30 + 50 − 5 = 75 frames. | No drawn frames or subjective visual guarantee. |
+| [Animation](skills/animation-director/SKILL.md) | Presets → timed position and velocity checks. Corrected middle key to 1.5 m. | Segment means cannot certify instantaneous limits, rig contact or playback. |
+| [Music](skills/music-director/SKILL.md) | Fixed production clock → meter, pulse unit and tempo sections. 317520 samples at 44100 Hz. | Score brief and timing only. Use authorized notation or synthesis for sound. |
+| [Sound](skills/sound-designer/SKILL.md) | Procedural effects → sample spans, overlap and short PCM measures. Identified 1800-sample collision. | No integrated LUFS certification, hearing test or generated audio. |
+| [Video](skills/video-editor/SKILL.md) | Ordered hard cuts → inclusive trims, overlaps, captions, crop, sync and bounded WAV checks. Click advanced 1600 samples in plan. | Fixed FFprobe test for WAV. No transcoding or variable-rate conform. |
+| [Quality](skills/quality-director/SKILL.md) | Audited identity echo → versioned evidence, conflict, coverage, regression and retest. Held short export. | Host must authenticate evidence and inspect media. |
+| [Thumbnail](skills/thumbnail-designer/SKILL.md) | Disabled → PNG header, inset, contrast, aspect and preview sizing. Repaired 22 px inset error. | Color inputs describe two swatches. No image-wide OCR or predicted CTR. |
+| [SEO](skills/seo-agent/SKILL.md) | Disabled → platform field budgets, duplicate tags and intent prioritization. 23-character offline title. | Current platform rules and audience metrics require real retrieval. |
+| [Analytics](skills/analytics-agent/SKILL.md) | Disabled → rate intervals, independent contrasts, watch time, trend, retention, anomaly flags, chart and conditional projection. | Uses Wilson and hybrid score intervals. Requested Wald computed separately. No causal inference from observational records. |
+| [Publishing](skills/publishing-agent/SKILL.md) | Disabled → offline approval, rights and schedule gate. Held the underspecified premiere. | Case 15 used manual gating. Tests exercised the executable gate. No account connector or proof of authority. |
+
+## Tool choices
+
+Every row works in text mode for planning. The included Python standard library tools are the deterministic option where code execution is permitted. Use authorized exported CSV data converted to the documented JSON examples when possible. For current research, native browsing or manually supplied public primary documents suffice. Without a provider, do not invent missing metrics. For external production, free options include [Krita](https://krita.org/en/) for drawing, [MuseScore](https://musescore.org/en) for notation, [Audacity](https://www.audacityteam.org/) for audio, [Kdenlive](https://kdenlive.org/) for editing and [FFprobe](https://ffmpeg.org/ffprobe.html) for metadata. These are optional alternatives, not bundled integrations. Host generation needs feature access, quota and authorization. No cost-free synthetic media or publishing service is assumed. Manual release through the authorized platform remains possible after explicit approval.

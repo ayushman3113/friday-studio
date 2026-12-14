@@ -1,0 +1,8 @@
+2026-12-14T04:20:09.7387146Z music-director python -I -B scripts/tool.py
+{"meter":[4,4],"beat_unit":[1,4],"rate":48000,"sections":[{"bpm":60,"bars":3}]}
+{"samples": 576000, "seconds": 12.0, "pulses_per_bar": "4", "grid": [{"bar": 1, "start": 0, "end": 192000, "beats": [0, 48000, 96000, 144000]}, {"bar": 2, "start": 192000, "end": 384000, "beats": [192000, 240000, 288000, 336000]}, {"bar": 3, "start": 384000, "end": 576000, "beats": [384000, 432000, 480000, 528000]}]}
+exit 0
+2026-12-14T04:20:10.0586389Z sound-designer python -I -B scripts/tool.py
+{"fps":25,"rate":48000,"samples":576000,"cues":[{"id":"VO1","start":0,"length":168000},{"id":"VO2","start":192000,"length":168000},{"id":"VO3","start":384000,"length":168000},{"id":"D3","start":168000,"length":19200},{"id":"click","frame":189,"length":4800},{"id":"A3","start":552000,"length":19200}]}
+{"cues": [{"id": "VO1", "start": 0, "end": 168000}, {"id": "VO2", "start": 192000, "end": 360000}, {"id": "VO3", "start": 384000, "end": 552000}, {"id": "D3", "start": 168000, "end": 187200}, {"id": "click", "start": 360960, "end": 365760}, {"id": "A3", "start": 552000, "end": 571200}], "overlaps": []}
+exit 0

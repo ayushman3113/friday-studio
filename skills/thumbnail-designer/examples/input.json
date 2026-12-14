@@ -1,0 +1,31 @@
+{
+  "size": [
+    1280,
+    720
+  ],
+  "aspect": [
+    16,
+    9
+  ],
+  "margin": 48,
+  "text_box": [
+    80,
+    100,
+    540,
+    200
+  ],
+  "cap_height": 90,
+  "text": [
+    255,
+    255,
+    255
+  ],
+  "background": [
+    30,
+    35,
+    40
+  ],
+  "preview_width": 240,
+  "min_contrast": 4.5,
+  "min_cap_px": 14
+}

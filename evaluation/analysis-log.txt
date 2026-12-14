@@ -1,0 +1,20 @@
+2026-12-14T04:19:13.5167018Z
+python scripts/tool.py
+{"cohorts":[{"id":"Control","impressions":400,"clicks":28,"eligible":400,"conversions":14},{"id":"Variant","impressions":400,"clicks":44,"eligible":400,"conversions":15}]}
+{"trend_pp_per_period": null, "cohorts": {"Control": {"ctr": {"rate": 0.07, "interval95": [0.0488716266997445, 0.0993089464277505]}, "conversion": {"rate": 0.035, "interval95": [0.020961294197977758, 0.057885139532918]}}, "Variant": {"ctr": {"rate": 0.11, "interval95": [0.08296867911910688, 0.1444509104616444]}, "conversion": {"rate": 0.0375, "interval95": [0.022855029814710874, 0.0609438424445134]}}}, "ctr_contrasts": [{"group": "Variant", "baseline": "Control", "delta_pp": 3.9999999999999996, "relative_lift": 0.5714285714285713, "interval95_pp": [0.012887449205180312, 8.041377722944478]}], "possible_outliers": [], "ctr_chart_per_2pp": ["Control 7.00% ####", "Variant 11.00% ######"], "note": "Independent Bernoulli intervals, unadjusted comparisons. Ordered rows need comparable exposure. Outliers require five rows and nonzero MAD."}
+exit 0
+2026-12-14T04:19:13.6608713Z
+python -
+from math import sqrt
+from statistics import NormalDist
+n = 400
+for outcome,a,b in [('clicks',28,44),('completions',14,15)]:
+    p,q = a/n,b/n
+    d = 100*(q-p)
+    se = 100*sqrt((p*(1-p)+q*(1-q))/n)
+    h = NormalDist().inv_cdf(.975)*se
+    print(outcome,dict(delta_pp=d,se_pp=se,CI95_pp=(d-h,d+h),relative_lift=q/p-1))
+clicks {'delta_pp': 3.9999999999999996, 'se_pp': 2.018662923818635, 'CI95_pp': (0.04349337238915307, 7.956506627610846), 'relative_lift': 0.5714285714285714}
+completions {'delta_pp': 0.24999999999999953, 'se_pp': 1.3216348777177456, 'CI95_pp': (-2.3403567610387794, 2.8403567610387785), 'relative_lift': 0.0714285714285714}
+exit 0
+2026-12-14T04:19:13.7774682Z

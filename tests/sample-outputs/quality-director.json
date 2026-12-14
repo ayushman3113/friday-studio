@@ -1,0 +1,25 @@
+{
+  "version": "cut2",
+  "verdicts": {
+    "tempo": "pass",
+    "credit": "fail",
+    "color": "unassessed"
+  },
+  "regressions_or_gaps": [
+    "credit"
+  ],
+  "coverage": 0.6666666666666666,
+  "evidence_record_complete": false,
+  "fixes": [
+    {
+      "id": "credit",
+      "version": "cut2",
+      "result": "fail",
+      "evidence": "Transcript 2 line 6 omits composer",
+      "severity": "major",
+      "correction": "Restore approved credit",
+      "retest": "Diff line 6 against approved credit sheet"
+    }
+  ],
+  "limitation": "Structural check only. Evidence contents require review."
+}

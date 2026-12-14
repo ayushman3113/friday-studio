@@ -1,0 +1,357 @@
+[
+  {
+    "skill": "friday-studio",
+    "input": {
+      "route": "research"
+    },
+    "result": {
+      "suggestion": [
+        {
+          "id": "t0",
+          "agent": "research-agent",
+          "deps": []
+        },
+        {
+          "id": "t1",
+          "agent": "quality-director",
+          "deps": [
+            "t0"
+          ]
+        }
+      ]
+    },
+    "exit": 0
+  },
+  {
+    "skill": "friday-studio",
+    "input": {
+      "route": "short"
+    },
+    "result": {
+      "suggestion": [
+        {
+          "id": "t0",
+          "agent": "research-agent",
+          "deps": []
+        },
+        {
+          "id": "t1",
+          "agent": "scriptwriter",
+          "deps": [
+            "t0"
+          ]
+        },
+        {
+          "id": "t2",
+          "agent": "storyboard-artist",
+          "deps": [
+            "t1"
+          ]
+        },
+        {
+          "id": "t3",
+          "agent": "music-director",
+          "deps": [
+            "t2"
+          ]
+        },
+        {
+          "id": "t4",
+          "agent": "sound-designer",
+          "deps": [
+            "t2"
+          ]
+        },
+        {
+          "id": "t5",
+          "agent": "video-editor",
+          "deps": [
+            "t2",
+            "t3",
+            "t4"
+          ]
+        },
+        {
+          "id": "t6",
+          "agent": "thumbnail-designer",
+          "deps": [
+            "t1"
+          ]
+        },
+        {
+          "id": "t7",
+          "agent": "seo-agent",
+          "deps": [
+            "t0",
+            "t1"
+          ]
+        },
+        {
+          "id": "t8",
+          "agent": "quality-director",
+          "deps": [
+            "t5",
+            "t6",
+            "t7"
+          ]
+        }
+      ]
+    },
+    "exit": 0
+  },
+  {
+    "skill": "friday-studio",
+    "input": {
+      "route": "engineering"
+    },
+    "result": {
+      "suggestion": [
+        {
+          "id": "t0",
+          "agent": "production-manager",
+          "deps": []
+        },
+        {
+          "id": "t1",
+          "agent": "quality-director",
+          "deps": [
+            "t0"
+          ]
+        }
+      ]
+    },
+    "exit": 0
+  },
+  {
+    "skill": "friday-studio",
+    "input": {
+      "route": "analytics"
+    },
+    "result": {
+      "suggestion": [
+        {
+          "id": "t0",
+          "agent": "analytics-agent",
+          "deps": []
+        },
+        {
+          "id": "t1",
+          "agent": "quality-director",
+          "deps": [
+            "t0"
+          ]
+        }
+      ]
+    },
+    "exit": 0
+  },
+  {
+    "skill": "friday-studio",
+    "input": {
+      "route": "publishing-agent"
+    },
+    "result": {
+      "suggestion": [
+        {
+          "id": "t0",
+          "agent": "publishing-agent",
+          "deps": []
+        }
+      ]
+    },
+    "exit": 0
+  },
+  {
+    "skill": "thumbnail-designer",
+    "input": {
+      "size": [
+        1080,
+        1920
+      ],
+      "aspect": [
+        9,
+        16
+      ],
+      "margin": 110,
+      "text_box": [
+        150,
+        300,
+        760,
+        270
+      ],
+      "cap_height": 130,
+      "text": [
+        255,
+        255,
+        255
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "preview_width": 180,
+      "min_contrast": 4.5,
+      "min_cap_px": 16
+    },
+    "result": {
+      "aspect": "9/16",
+      "contrast": 21.0,
+      "preview_cap_px": 21.666666666666668,
+      "issues": []
+    },
+    "exit": 0
+  },
+  {
+    "skill": "seo-agent",
+    "input": {
+      "platform": "youtube-video",
+      "title": "Did your CSV import lose a row?",
+      "description": "Compare your source count with a SQL count in an empty demo table. An illustrative mismatch."
+    },
+    "result": {
+      "platform": "youtube-video",
+      "lengths": {
+        "title": 31,
+        "description": 92,
+        "tags": 0
+      },
+      "limits": {
+        "title": 100,
+        "description": 5000,
+        "tags": 500
+      },
+      "issues": [],
+      "provisional_rank": []
+    },
+    "exit": 0
+  },
+  {
+    "skill": "storyboard-artist",
+    "input": {
+      "fps": [
+        25,
+        1
+      ],
+      "runtime_frames": 250,
+      "beats": [
+        "demo"
+      ],
+      "shots": [
+        {
+          "id": "take",
+          "frames": 225,
+          "covers": [
+            "demo"
+          ]
+        }
+      ]
+    },
+    "result": {
+      "shots": [
+        {
+          "id": "take",
+          "first": 1,
+          "last": 225,
+          "event_frame": null,
+          "seconds": "9",
+          "start_seconds": "0"
+        }
+      ],
+      "total_frames": 225,
+      "seconds": "9",
+      "delta_frames": -25,
+      "missing_beats": [],
+      "extra_beats": [],
+      "direction_flags": []
+    },
+    "exit": 0
+  },
+  {
+    "skill": "storyboard-artist",
+    "input": {
+      "fps": [
+        25,
+        1
+      ],
+      "runtime_frames": 375,
+      "beats": [
+        "demo"
+      ],
+      "shots": [
+        {
+          "id": "take",
+          "frames": 225,
+          "covers": [
+            "demo"
+          ]
+        }
+      ]
+    },
+    "result": {
+      "shots": [
+        {
+          "id": "take",
+          "first": 1,
+          "last": 225,
+          "event_frame": null,
+          "seconds": "9",
+          "start_seconds": "0"
+        }
+      ],
+      "total_frames": 225,
+      "seconds": "9",
+      "delta_frames": -150,
+      "missing_beats": [],
+      "extra_beats": [],
+      "direction_flags": []
+    },
+    "exit": 0
+  },
+  {
+    "skill": "quality-director",
+    "input": {
+      "version": "draft",
+      "requirements": [
+        "duration",
+        "sound",
+        "approval"
+      ],
+      "checks": [
+        {
+          "id": "duration",
+          "version": "draft",
+          "result": "fail",
+          "severity": "major",
+          "evidence": "9s against conflicting 10s and 15s",
+          "correction": "Resolve duration then revise",
+          "retest": "Match approved total frames"
+        }
+      ]
+    },
+    "result": {
+      "version": "draft",
+      "verdicts": {
+        "duration": "fail",
+        "sound": "unassessed",
+        "approval": "unassessed"
+      },
+      "regressions_or_gaps": [],
+      "coverage": 0.3333333333333333,
+      "evidence_record_complete": false,
+      "fixes": [
+        {
+          "id": "duration",
+          "version": "draft",
+          "result": "fail",
+          "severity": "major",
+          "evidence": "9s against conflicting 10s and 15s",
+          "correction": "Resolve duration then revise",
+          "retest": "Match approved total frames"
+        }
+      ],
+      "limitation": "Structural check only. Evidence contents require review."
+    },
+    "exit": 0
+  }
+]

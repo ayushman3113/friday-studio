@@ -1,0 +1,33 @@
+{
+  "cohorts": [
+    {
+      "id": "A",
+      "impressions": 1000,
+      "clicks": 100,
+      "views": 110,
+      "watch_seconds": 3300,
+      "eligible": 100,
+      "conversions": 8,
+      "retention": [
+        110,
+        85,
+        70
+      ]
+    },
+    {
+      "id": "B",
+      "impressions": 1000,
+      "clicks": 150,
+      "views": 160,
+      "watch_seconds": 6400,
+      "eligible": 150,
+      "conversions": 10,
+      "retention": [
+        160,
+        121,
+        110
+      ]
+    }
+  ],
+  "forecast_impressions": 2000
+}

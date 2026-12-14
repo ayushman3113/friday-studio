@@ -1,0 +1,27 @@
+{
+  "edl": [
+    {
+      "id": "wide",
+      "first": 1,
+      "last": 20,
+      "seconds": 0.0,
+      "sample": 0
+    },
+    {
+      "id": "detail",
+      "first": 17,
+      "last": 36,
+      "seconds": 0.6666666666666666,
+      "sample": 32000
+    }
+  ],
+  "frames": 36,
+  "seconds": 1.5,
+  "samples": 72000,
+  "issues": [],
+  "late_by_samples": 1100,
+  "center_crop_source_wh": [
+    607.5,
+    1080.0
+  ]
+}

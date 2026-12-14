@@ -1,0 +1,120 @@
+{
+  "project": "simulated",
+  "objective": "Failure recovery exercise only",
+  "constraints": [],
+  "decisions": [],
+  "assets": [],
+  "research": [],
+  "creative": [],
+  "history": [],
+  "tasks": [
+    {
+      "id": "source",
+      "agent": "research-agent",
+      "objective": "Web unavailable",
+      "inputs": [],
+      "deps": [],
+      "outputs": [],
+      "evidence": [],
+      "constraints": [],
+      "issues": [
+        "Web unavailable"
+      ],
+      "checks": {},
+      "status": "Blocked",
+      "acceptance": [
+        "Resolve Web unavailable"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "duration",
+      "agent": "production-manager",
+      "objective": "Conflicting runtimes",
+      "inputs": [],
+      "deps": [],
+      "outputs": [],
+      "evidence": [],
+      "constraints": [],
+      "issues": [
+        "Conflicting runtimes"
+      ],
+      "checks": {},
+      "status": "Awaiting input",
+      "acceptance": [
+        "Resolve Conflicting runtimes"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "edit",
+      "agent": "video-editor",
+      "objective": "9 seconds failed both alternatives",
+      "inputs": [],
+      "deps": [
+        "duration"
+      ],
+      "outputs": [],
+      "evidence": [],
+      "constraints": [],
+      "issues": [
+        "9 seconds failed both alternatives"
+      ],
+      "checks": {},
+      "status": "Requires revision",
+      "acceptance": [
+        "Resolve 9 seconds failed both alternatives"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "audio",
+      "agent": "sound-designer",
+      "objective": "Simulated audio worker failure",
+      "inputs": [],
+      "deps": [
+        "edit"
+      ],
+      "outputs": [],
+      "evidence": [],
+      "constraints": [],
+      "issues": [
+        "Simulated audio worker failure"
+      ],
+      "checks": {},
+      "status": "Failed",
+      "acceptance": [
+        "Resolve Simulated audio worker failure"
+      ],
+      "next": null,
+      "revisions": 0
+    },
+    {
+      "id": "upload",
+      "agent": "publishing-agent",
+      "objective": "No authorization",
+      "inputs": [],
+      "deps": [
+        "source",
+        "audio"
+      ],
+      "outputs": [],
+      "evidence": [],
+      "constraints": [],
+      "issues": [
+        "No authorization"
+      ],
+      "checks": {},
+      "status": "Blocked",
+      "acceptance": [
+        "Resolve No authorization"
+      ],
+      "next": null,
+      "revisions": 0
+    }
+  ],
+  "refs": {}
+}

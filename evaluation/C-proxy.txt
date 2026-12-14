@@ -1,0 +1,15 @@
+1. N/A
+2. N/A
+3. N/A
+4. N/A
+5. Scene 2 side-view prompt — Show the character in left profile, blue patch visible on their own left sleeve. Sunset rays enter through the west windows. Preserve the silhouette and room layout. Compare the last and first frames across the cut for patch placement and light direction at delivery size.
+6. Take 1 spans frames 1-30, take 2 spans 26-75. Frames 26-30 overlap (5 frames), giving 75 frames or 3 s. After each rightward exit, enter from screen left traveling right. Restage the wrong-side entry. Check pose, direction and lighting across frames 25-26 and 30-31 and at the next reentry.
+7. Frames 1-11 and 11-21 each span 0.5 s. Mean speeds are 4 m/s (over cap) and 2 m/s. Set frame 11 to 1.5 m and interpolate linearly throughout for 3 m/s. Any easing below 3 requires exceeding the cap elsewhere. Check each frame step is 0.15 m and verify subframe speeds.
+8. Count two dotted-quarter beats per 6/8 bar. Bars 1-3 use 6 beats at 75 BPM, samples [0,211680). Switch at sample 211680 to 100 BPM for bars 4-5, 4 beats over [211680,317520). Total 10 beats, 7.2 s or 317520 samples at 44100 Hz. Repeat a two-note tonic-fifth motif over a tonic drone, keeping the dotted-quarter pulse.
+9. At 1920 samples/frame, frame 11 starts at 19200. Chime [19200,25200) overlaps narration [0,21000) by 1800 samples (37.5 ms). Protect speech by delaying the attack to 21000, ending at 27000. Earliest frame-aligned alternative is frame 12, [21120,27120). Keep the tail and fade within the cue.
+10. At 1600 samples/frame, a (source 4-33) fills timeline frames 1-30 and b (6-20) fills 31-45. Total 45 frames, 1.5 s or 72000 samples. Flash b8 lands on timeline frame 33 at sample 51200. Click offset is 52800 minus 51200 = +1600 samples (one frame late). Advance the click one frame, preserve cuts and verify sync.
+11. Hold release. Reported picture fails at 49/25 = 1.96 s, one frame (40 ms) short. Audio duration passes at 96000/48000 = 2 s. Speech intelligibility remains unassessed without playback. Restore the missing picture frame and verify the export contains 50 frames and 96000 samples ending together. Listen through the full mix for clear, complete speech and check sync before release.
+12. N/A
+13. N/A
+14. N/A
+15. N/A

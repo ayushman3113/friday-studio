@@ -1,0 +1,57 @@
+{
+  "tasks": [
+    {
+      "id": "outline",
+      "duration": 2,
+      "resource": "editor",
+      "effort": 3,
+      "rate": 20,
+      "requirements": [
+        "r1"
+      ],
+      "acceptance": "Three sourced claims"
+    },
+    {
+      "id": "record",
+      "duration": 4,
+      "deps": [
+        "outline"
+      ],
+      "resource": "editor",
+      "effort": 2,
+      "rate": 20,
+      "acceptance": "Read is within 1 s of target",
+      "state": "failed"
+    },
+    {
+      "id": "titles",
+      "duration": 3,
+      "deps": [
+        "outline"
+      ],
+      "resource": "editor",
+      "effort": 1,
+      "rate": 20,
+      "acceptance": "All names matched to brief"
+    },
+    {
+      "id": "mix",
+      "duration": 1,
+      "deps": [
+        "record",
+        "titles"
+      ],
+      "effort": 2,
+      "rate": 20,
+      "acceptance": "No speech overlaps the sting"
+    }
+  ],
+  "risks": [
+    {
+      "task": "record",
+      "probability": 0.25,
+      "loss": 80,
+      "mitigation": "Reserve a second recording slot"
+    }
+  ]
+}

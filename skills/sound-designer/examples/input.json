@@ -1,0 +1,17 @@
+{
+  "fps": 25,
+  "rate": 48000,
+  "samples": 48000,
+  "cues": [
+    {
+      "id": "voice",
+      "start": 0,
+      "length": 24000
+    },
+    {
+      "id": "bell",
+      "frame": 13,
+      "length": 5000
+    }
+  ]
+}

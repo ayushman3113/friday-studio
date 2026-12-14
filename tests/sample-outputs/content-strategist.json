@@ -1,0 +1,52 @@
+{
+  "ranking": [
+    [
+      "repair-demo",
+      7.0
+    ],
+    [
+      "repair-faq",
+      6.8
+    ]
+  ],
+  "score_bounds": {
+    "repair-demo": [
+      6.14285714,
+      7.75
+    ],
+    "repair-faq": [
+      6.5,
+      7.14285714
+    ]
+  },
+  "sensitivity": [
+    {
+      "criterion": "fit",
+      "relative_change": -0.5,
+      "leaders": [
+        "repair-faq"
+      ]
+    },
+    {
+      "criterion": "fit",
+      "relative_change": 0.5,
+      "leaders": [
+        "repair-demo"
+      ]
+    },
+    {
+      "criterion": "feasibility",
+      "relative_change": -0.5,
+      "leaders": [
+        "repair-demo"
+      ]
+    },
+    {
+      "criterion": "feasibility",
+      "relative_change": 0.5,
+      "leaders": [
+        "repair-faq"
+      ]
+    }
+  ]
+}
